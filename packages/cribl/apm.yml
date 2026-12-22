@@ -1,0 +1,14 @@
+name: cribl
+version: 0.1.0 # x-release-please-version
+description: Cribl app creation and pull request review.
+author: JacobPEvans
+license: Apache-2.0
+includes: auto
+dependencies:
+  apm:
+    - jpe-ai-agents/agent-skills/packages/core#v0
+    - Cribl-Community/claude-cribl-app-plugins/plugins/app-creation/skills/app-brief#e7d9e2d8b13867cf6b4ead63c85adef5fabbed45 # v3.0.0
+    - Cribl-Community/claude-cribl-app-plugins/plugins/app-creation/skills/app-implement#e7d9e2d8b13867cf6b4ead63c85adef5fabbed45 # v3.0.0
+    - Cribl-Community/claude-cribl-app-plugins/plugins/app-creation/skills/app-questions#e7d9e2d8b13867cf6b4ead63c85adef5fabbed45 # v3.0.0
+    - Cribl-Community/claude-cribl-app-plugins/plugins/app-creation/skills/app-validate#e7d9e2d8b13867cf6b4ead63c85adef5fabbed45 # v3.0.0
+    - Cribl-Community/claude-cribl-app-plugins/plugins/app-creation/skills/review-pr#e7d9e2d8b13867cf6b4ead63c85adef5fabbed45 # v3.0.0
